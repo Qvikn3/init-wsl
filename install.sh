@@ -8,6 +8,11 @@ wget -qO - https://packages.adoptium.net/artifactory/api/gpg/key/public | gpg --
 echo "deb https://packages.adoptium.net/artifactory/deb $(awk -F= '/^VERSION_CODENAME/{print$2}' /etc/os-release) main" | sudo tee /etc/apt/sources.list.d/adoptium.list
 sudo apt update
 sudo apt install -y temurin-21-jdk temurin-25-jdk java-common
+sudo update-java-alternatives -s temurin-25-jdk-amd64
 echo "Creating some directories."
 mkdir -p ~/workspace
-mkdir ~/.m2
+mkdir -p ~/.m2
+echo "Installing Claude Code."
+curl -fsSL https://claude.ai/install.sh | bash
+echo 'export PATH="$HOME/.local/bin:$PATH"' >> ~/.bashrc && source ~/.bashrc
+echo "Installing Docker"
