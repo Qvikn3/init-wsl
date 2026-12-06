@@ -14,7 +14,7 @@ echo "Installing Java/JDKs."
 wget -qO - https://packages.adoptium.net/artifactory/api/gpg/key/public | gpg --dearmor | sudo tee /etc/apt/trusted.gpg.d/adoptium.gpg > /dev/null
 echo "deb https://packages.adoptium.net/artifactory/deb $(awk -F= '/^VERSION_CODENAME/{print$2}' /etc/os-release) main" | sudo tee /etc/apt/sources.list.d/adoptium.list
 sudo apt update
-sudo apt install -y temurin-21-jdk temurin-25-jdk java-common
+sudo apt install -y temurin-17-jdk temurin-21-jdk temurin-25-jdk java-common
 sudo update-java-alternatives -s temurin-25-jdk-amd64
 
 echo "Installing Docker"
