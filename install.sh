@@ -2,4 +2,4 @@ echo "This script will use sudo to set up your Linux distro. You will therefore 
 sudo -v
 sudo apt update
 echo "Installing some essentials needed for other tools."
-sudo apt install -y bind9-dnsutils tcpdump build-essentials wget apt-transport-https gpg git ca-certificates curl socat bubblewrap
+sudo apt install -y bind9-dnsutils tcpdump build-essential wget apt-transport-https gpg git ca-certificates curl socat bubblewrap
