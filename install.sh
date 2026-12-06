@@ -39,3 +39,13 @@ echo "Installing Claude Code."
 curl -fsSL https://claude.ai/install.sh | bash
 echo 'export PATH="$HOME/.local/bin:$PATH"' >> ~/.bashrc && source ~/.bashrc
 
+cat << EOF
+Installation successfully completed.
+Here are some things you'll likely need to do next:
+1. Set up git config by running
+git config --global user.name "Your Name Here"
+git config --global user.email "Your Email Here"
+2. Set up ssh keys by running
+ssh-keygen -t ed25519 -C "Your Email Here"
+You will then need to add the public key to GitHub. Remember to authorize the key if needed.
+EOF
