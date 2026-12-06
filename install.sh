@@ -3,7 +3,7 @@ sudo -v
 sudo apt update
 
 echo "Installing some essentials needed for other tools."
-sudo apt install -y bind9-dnsutils tcpdump build-essential wget apt-transport-https gpg git ca-certificates curl socat bubblewrap util-linux-extra
+sudo apt install -y bind9-dnsutils tcpdump build-essential wget apt-transport-https gpg git ca-certificates curl socat bubblewrap util-linux-extra zip unzip
 
 echo "Creating some directories."
 mkdir -p ~/workspace
